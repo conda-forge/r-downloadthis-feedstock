@@ -3,7 +3,7 @@
 
 package:
   name: r-downloadthis
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 93735f2dec2c6b9f82b04126daf0fa5415f2902042bedce9906a078319aea20c
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
